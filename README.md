@@ -19,8 +19,8 @@
 
 ## 📊 GitHub Stats
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=SHRIJA-S-S&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SHRIJA-S-S&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
 ## 🚀 Featured Projects
@@ -30,7 +30,7 @@
 | [**Project 2**](link) | One-line description | Unreal Engine |
 
 ## 🐍 Contribution Snake
-![snake](https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-snake.svg)
+![snake](https://raw.githubusercontent.com/SHRIJA-S-S/SHRIJA-S-S/output/github-snake.svg)
 
 ## 🤝 Connect
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINK)
