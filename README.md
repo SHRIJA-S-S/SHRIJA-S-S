@@ -7,7 +7,7 @@
     </td>
     <td width="75%" align="center">
       <h1>SHRIJA SUMATHI SUBRAMANIAN</h1>
-      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=2500&pause=1000&color=A78BFA&center=true&vCenter=true&width=700&height=60&lines=Computer+Science+Engineering+Student;AI+Developer;Full+Stack+Developer;AR+%26+VR+Enthusiast" alt="Typing animation"/>
+      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=2500&pause=1000&color=A78BFA&center=true&vCenter=true&width=700&height=60&lines=Computer+Science+Engineering+Student;AI+/+ML+Developer;Full+Stack+Developer;AR+%26+VR+Enthusiast" alt="Typing animation"/>
     </td>
   </tr>
 </table>
