@@ -6,7 +6,7 @@
       <img src="https://github.com/SHRIJA-S-S.png?size=300" width="100%" alt="Shrija"/>
     </td>
     <td width="75%" align="center">
-      <h1>SHRIJA SUBRAMANIAN</h1>
+      <h1>SHRIJA SUMATHI SUBRAMANIAN</h1>
       <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=2500&pause=1000&color=A78BFA&center=true&vCenter=true&width=700&height=60&lines=Computer+Science+Engineering+Student;AI+Developer;Full+Stack+Developer;AR+%26+VR+Enthusiast" alt="Typing animation"/>
     </td>
   </tr>
@@ -20,11 +20,11 @@
   <tr>
     <td>
 
-- 🎓 Computer Science Engineering student
-- 💻 I enjoy building web apps and AI-based projects
-- 🥽 Interested in AR and VR experiences
-- 🌱 Always learning something new
-- 📫 Reach me through the links below
+- Computer Science Engineering student
+- I enjoy building web apps and AI-based projects
+- Interested in AR and VR experiences
+- Always learning something new
+- Reach me through the links below
 
 </td>
   </tr>
