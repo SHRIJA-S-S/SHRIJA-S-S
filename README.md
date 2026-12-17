@@ -81,6 +81,12 @@
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=SHRIJA-S-S&theme=tokyonight&hide_border=true" width="100%"/>
 
+## 🌳 LeetCode Ecosystem
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/SHRIJA-S-S/leetcode-ecosystem-test/main/leetcode-ecosystem.svg" width="100%" alt="3D LeetCode Ecosystem"/>
+</p>
+
 ## 🐍 Contribution Snake
 
 <img src="https://raw.githubusercontent.com/SHRIJA-S-S/SHRIJA-S-S/output/github-snake.svg" width="100%" alt="snake animation"/>
