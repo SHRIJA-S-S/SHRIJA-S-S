@@ -74,21 +74,21 @@ Git • GitHub • Figma • Blender
 <td width="33%" align="center">
 
 <a href="https://github.com/SHRIJA-S-S/ternary-duel">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=SHRIJA-S-S&repo=ternary-duel&theme=tokyonight&hide_border=true" width="100%"/>
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=SHRIJA-S-S&repo=ternary-duel&theme=tokyonight&hide_border=true" width="100%" alt="Ternary Duel project"/>
 </a>
 
 </td>
 <td width="33%" align="center">
 
 <a href="https://github.com/SHRIJA-S-S/AR-Loomis">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=SHRIJA-S-S&repo=AR-Loomis&theme=tokyonight&hide_border=true" width="100%"/>
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=SHRIJA-S-S&repo=AR-Loomis&theme=tokyonight&hide_border=true" width="100%" alt="AR Loomis project"/>
 </a>
 
 </td>
 <td width="33%" align="center">
 
 <a href="https://github.com/SHRIJA-S-S/tri-qr">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=SHRIJA-S-S&repo=tri-qr&theme=tokyonight&hide_border=true" width="100%"/>
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=SHRIJA-S-S&repo=tri-qr&theme=tokyonight&hide_border=true" width="100%" alt="TriQR project"/>
 </a>
 
 </td>
@@ -120,17 +120,17 @@ Git • GitHub • Figma • Blender
   <img
     src="https://raw.githubusercontent.com/SHRIJA-S-S/leetcode-ecosystem-test/main/site/preview.gif"
     width="100%"
-    alt="Automatically rotating 3D LeetCode garden"
+    alt="Automatically rotating 3D LeetCode botanical garden"
   />
 </p>
 
 <p align="center">
-  <b>🌱 Every problem solved helps my garden grow.</b>
+  <b>🌱 Every problem solved helps the garden grow.</b>
 </p>
 
 <p align="center">
   <a href="https://shrija-s-s.github.io/leetcode-ecosystem-test/">
-    Explore the interactive 3D garden →
+    🌍 Explore the 3D Garden Website
   </a>
 </p>
 
