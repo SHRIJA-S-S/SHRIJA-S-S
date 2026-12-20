@@ -146,14 +146,7 @@ Git • GitHub • Figma • Blender
   />
 </p>
 
----
-## 🎏 Git Koi
 
-<p align="center">
-  <img src="koi/koi.gif" width="256" alt="My animated GitHub contribution koi"/>
-</p>
-
----
 
 ## 🤝 Connect With Me
 
