@@ -8,8 +8,6 @@
 &#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=1000&color=A78BFA&center=true&vCenter=true&width=750&height=55&lines=Computer+Science+Engineering+Student;AI%2FML+Developer;Full+Stack+Developer;AR+%26+VR+Enthusiast](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=22\&duration=2500\&pause=1000\&color=A78BFA\&center=true\&vCenter=true\&width=750\&height=55\&lines=Computer+Science+Engineering+Student;AI%2FML+Developer;Full+Stack+Developer;AR+%26+VR+Enthusiast)" alt="Typing animation"/>
 \</p>
 
-\<!-- ================= SOCIAL LINKS ================= -->
-
 \<p align="center">
 &#x20; \<a href="mailto\:shrijasumathisubbu\@gmail.com">
 &#x20;   \<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/>
@@ -42,29 +40,23 @@
 \</p>
 
 \<table width="100%">
-\<tr>
-\<td width="33%" align="center" valign="top">
-
-**Programming**
-
-Java • C • C++ • Python
-
-\</td>
-\<td width="34%" align="center" valign="top">
-
-**Web Development**
-
-HTML • CSS • JavaScript • React
-
-\</td>
-\<td width="33%" align="center" valign="top">
-
-**Tools & Design**
-
-Git • GitHub • Figma • Blender
-
-\</td>
-\</tr>
+&#x20; \<tr>
+&#x20;   \<td width="33%" align="center" valign="top">
+&#x20;     \<b>Programming\</b>
+&#x20;     \<br/>\<br/>
+&#x20;     Java • C • C++ • Python
+&#x20;   \</td>
+&#x20;   \<td width="34%" align="center" valign="top">
+&#x20;     \<b>Web Development\</b>
+&#x20;     \<br/>\<br/>
+&#x20;     HTML • CSS • JavaScript • React
+&#x20;   \</td>
+&#x20;   \<td width="33%" align="center" valign="top">
+&#x20;     \<b>Tools & Design\</b>
+&#x20;     \<br/>\<br/>
+&#x20;     Git • GitHub • Figma • Blender
+&#x20;   \</td>
+&#x20; \</tr>
 \</table>
 
 ---
@@ -76,79 +68,50 @@ Git • GitHub • Figma • Blender
 \</p>
 
 \<table width="100%">
-\<tr>
-\<td width="50%" valign="top" align="center">
-
-### ⚔️ Ternary Duel
-
-\<a href="[https://github.com/SHRIJA-S-S/ternary-duel](https://github.com/SHRIJA-S-S/ternary-duel)">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/pin/?username=SHRIJA-S-S&repo=ternary-duel&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/pin/?username=SHRIJA-S-S\&repo=ternary-duel\&theme=tokyonight\&hide_border=true)" width="100%" alt="Ternary Duel repository"/>
-\</a>
-
-\<p>
-An algorithm-inspired number guessing game based on the Fake Coin Problem's three-way elimination concept.
-\</p>
-
-\<a href="[https://ternary-duel.vercel.app/](https://ternary-duel.vercel.app/)">
-&#x20; 🎮 Live Demo
-\</a>
-
-\</td>
-\<td width="50%" valign="top" align="center">
-
-### 🔷 TriQR
-
-\<a href="[https://github.com/SHRIJA-S-S/triqr](https://github.com/SHRIJA-S-S/triqr)">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/pin/?username=SHRIJA-S-S&repo=triqr&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/pin/?username=SHRIJA-S-S\&repo=triqr\&theme=tokyonight\&hide_border=true)" width="100%" alt="TriQR repository"/>
-\</a>
-
-\<p>
-An AI-powered 3D identity builder that transforms links into interactive QR experiences.
-\</p>
-
-\<a href="[https://github.com/SHRIJA-S-S/triqr](https://github.com/SHRIJA-S-S/triqr)">
-&#x20; View Project ↗
-\</a>
-
-\</td>
-\</tr>
-
-\<tr>
-\<td width="50%" valign="top" align="center">
-
-### 🎨 AR Loomis
-
-\<a href="[https://github.com/SHRIJA-S-S/AR-Loomis](https://github.com/SHRIJA-S-S/AR-Loomis)">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/pin/?username=SHRIJA-S-S&repo=AR-Loomis&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/pin/?username=SHRIJA-S-S\&repo=AR-Loomis\&theme=tokyonight\&hide_border=true)" width="100%" alt="AR Loomis repository"/>
-\</a>
-
-\<p>
-An AR-assisted drawing experience focused on learning facial construction through Loomis guidelines.
-\</p>
-
-\<a href="[https://github.com/SHRIJA-S-S/AR-Loomis](https://github.com/SHRIJA-S-S/AR-Loomis)">
-&#x20; View Project ↗
-\</a>
-
-\</td>
-\<td width="50%" valign="top" align="center">
-
-### 🌳 LeetCode Ecosystem
-
-\<a href="[https://github.com/SHRIJA-S-S/leetcode-ecosystem-test](https://github.com/SHRIJA-S-S/leetcode-ecosystem-test)">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/pin/?username=SHRIJA-S-S&repo=leetcode-ecosystem-test&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/pin/?username=SHRIJA-S-S\&repo=leetcode-ecosystem-test\&theme=tokyonight\&hide_border=true)" width="100%" alt="LeetCode Ecosystem repository"/>
-\</a>
-
-\<p>
-A visual 3D botanical garden that grows with coding problem-solving progress.
-\</p>
-
-\<a href="[https://shrija-s-s.github.io/leetcode-ecosystem-test/](https://shrija-s-s.github.io/leetcode-ecosystem-test/)">
-&#x20; Explore Garden ↗
-\</a>
-
-\</td>
-\</tr>
+&#x20; \<tr>
+&#x20;   \<td width="50%" align="center" valign="top">
+&#x20;     \<h3>⚔️ Ternary Duel\</h3>
+&#x20;     \<a href="[https://github.com/SHRIJA-S-S/ternary-duel](https://github.com/SHRIJA-S-S/ternary-duel)">
+&#x20;       \<img src="[https://github-readme-stats.vercel.app/api/pin/?username=SHRIJA-S-S&repo=ternary-duel&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/pin/?username=SHRIJA-S-S\&repo=ternary-duel\&theme=tokyonight\&hide_border=true)" width="100%" alt="Ternary Duel repository"/>
+&#x20;     \</a>
+&#x20;     \<p>
+&#x20;       An algorithm-inspired number guessing game applying three-way elimination inspired by the Fake Coin Problem.
+&#x20;     \</p>
+&#x20;     \<a href="[https://ternary-duel.vercel.app/](https://ternary-duel.vercel.app/)">🎮 Live Demo\</a>
+&#x20;   \</td>
+&#x20;   \<td width="50%" align="center" valign="top">
+&#x20;     \<h3>🔷 TriQR\</h3>
+&#x20;     \<a href="[https://github.com/SHRIJA-S-S/triqr](https://github.com/SHRIJA-S-S/triqr)">
+&#x20;       \<img src="[https://github-readme-stats.vercel.app/api/pin/?username=SHRIJA-S-S&repo=triqr&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/pin/?username=SHRIJA-S-S\&repo=triqr\&theme=tokyonight\&hide_border=true)" width="100%" alt="TriQR repository"/>
+&#x20;     \</a>
+&#x20;     \<p>
+&#x20;       An interactive 3D QR identity project combining personal links, customization and 3D experiences.
+&#x20;     \</p>
+&#x20;     \<a href="[https://github.com/SHRIJA-S-S/triqr](https://github.com/SHRIJA-S-S/triqr)">View Project ↗\</a>
+&#x20;   \</td>
+&#x20; \</tr>
+&#x20; \<tr>
+&#x20;   \<td width="50%" align="center" valign="top">
+&#x20;     \<h3>🎨 AR Loomis\</h3>
+&#x20;     \<a href="[https://github.com/SHRIJA-S-S/AR-Loomis](https://github.com/SHRIJA-S-S/AR-Loomis)">
+&#x20;       \<img src="[https://github-readme-stats.vercel.app/api/pin/?username=SHRIJA-S-S&repo=AR-Loomis&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/pin/?username=SHRIJA-S-S\&repo=AR-Loomis\&theme=tokyonight\&hide_border=true)" width="100%" alt="AR Loomis repository"/>
+&#x20;     \</a>
+&#x20;     \<p>
+&#x20;       An AR-assisted drawing application designed to help users learn facial construction using Loomis guidelines.
+&#x20;     \</p>
+&#x20;     \<a href="[https://github.com/SHRIJA-S-S/AR-Loomis](https://github.com/SHRIJA-S-S/AR-Loomis)">View Project ↗\</a>
+&#x20;   \</td>
+&#x20;   \<td width="50%" align="center" valign="top">
+&#x20;     \<h3>🌳 LeetCode Ecosystem\</h3>
+&#x20;     \<a href="[https://github.com/SHRIJA-S-S/leetcode-ecosystem-test](https://github.com/SHRIJA-S-S/leetcode-ecosystem-test)">
+&#x20;       \<img src="[https://github-readme-stats.vercel.app/api/pin/?username=SHRIJA-S-S&repo=leetcode-ecosystem-test&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/pin/?username=SHRIJA-S-S\&repo=leetcode-ecosystem-test\&theme=tokyonight\&hide_border=true)" width="100%" alt="LeetCode Ecosystem repository"/>
+&#x20;     \</a>
+&#x20;     \<p>
+&#x20;       A 3D botanical garden that visually represents coding progress through a growing ecosystem.
+&#x20;     \</p>
+&#x20;     \<a href="[https://shrija-s-s.github.io/leetcode-ecosystem-test/](https://shrija-s-s.github.io/leetcode-ecosystem-test/)">Explore Garden ↗\</a>
+&#x20;   \</td>
+&#x20; \</tr>
 \</table>
 
 \<p align="center">
@@ -162,14 +125,14 @@ A visual 3D botanical garden that grows with coding problem-solving progress.
 ## 📊 GitHub Statistics
 
 \<table width="100%">
-\<tr>
-\<td width="50%" valign="top">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=SHRIJA-S-S&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&card_width=450](https://github-readme-stats.vercel.app/api?username=SHRIJA-S-S\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true\&card_width=450)" width="100%" alt="GitHub statistics"/>
-\</td>
-\<td width="50%" valign="top">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=SHRIJA-S-S&layout=compact&langs_count=5&theme=tokyonight&hide_border=true&card_width=450](https://github-readme-stats.vercel.app/api/top-langs/?username=SHRIJA-S-S\&layout=compact\&langs_count=5\&theme=tokyonight\&hide_border=true\&card_width=450)" width="100%" alt="Most used languages"/>
-\</td>
-\</tr>
+&#x20; \<tr>
+&#x20;   \<td width="50%" align="center" valign="top">
+&#x20;     \<img src="[https://github-readme-stats.vercel.app/api?username=SHRIJA-S-S&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&card_width=450](https://github-readme-stats.vercel.app/api?username=SHRIJA-S-S\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true\&card_width=450)" width="100%" alt="GitHub statistics"/>
+&#x20;   \</td>
+&#x20;   \<td width="50%" align="center" valign="top">
+&#x20;     \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=SHRIJA-S-S&layout=compact&langs_count=5&theme=tokyonight&hide_border=true&card_width=450](https://github-readme-stats.vercel.app/api/top-langs/?username=SHRIJA-S-S\&layout=compact\&langs_count=5\&theme=tokyonight\&hide_border=true\&card_width=450)" width="100%" alt="Most used languages"/>
+&#x20;   \</td>
+&#x20; \</tr>
 \</table>
 
 \<p align="center">
@@ -202,13 +165,17 @@ A visual 3D botanical garden that grows with coding problem-solving progress.
 
 ## 🐍 Contribution Snake
 
-\<p align="center">   \<img src="[https://raw.githubusercontent.com/SHRIJA-S-S/SHRIJA-S-S/output/github-snake.svg](https://raw.githubusercontent.com/SHRIJA-S-S/SHRIJA-S-S/output/github-snake.svg)" width="100%" alt="GitHub contribution snake"/> \</p>
+\<p align="center">
+&#x20; \<img src="[https://raw.githubusercontent.com/SHRIJA-S-S/SHRIJA-S-S/output/github-snake.svg](https://raw.githubusercontent.com/SHRIJA-S-S/SHRIJA-S-S/output/github-snake.svg)" width="100%" alt="GitHub contribution snake"/>
+\</p>
 
 ---
 
 ## 🎏 Git Koi
 
-\<p align="center">   \<img src="koi/koi.gif" width="250" alt="Animated Git contribution koi"/> \</p>
+\<p align="center">
+&#x20; \<img src="./koi/koi.gif" width="250" alt="Animated Git contribution koi"/>
+\</p>
 
 ---
 
