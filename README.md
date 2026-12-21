@@ -67,67 +67,73 @@
   <i>Some of the things I've been learning, designing and building.</i>
 </p>
 
-<table width="100%">
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <h3>⚔️ Ternary Duel</h3>
+### ⚔️ Ternary Duel
 
-      <a href="https://github.com/SHRIJA-S-S/ternary-duel">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=SHRIJA-S-S&repo=ternary-duel&theme=tokyonight&hide_border=true" width="100%" alt="Ternary Duel"/>
-      </a>
+<p align="center">
+  <a href="https://github.com/SHRIJA-S-S/ternary-duel">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=SHRIJA-S-S&repo=ternary-duel&theme=tokyonight&hide_border=true" width="48%" alt="Ternary Duel"/>
+  </a>
+</p>
 
-      <p>
-        An algorithm-inspired number guessing game applying three-way elimination based on the Fake Coin Problem.
-      </p>
+An algorithm-inspired number guessing game based on the Fake Coin Problem's three-way elimination concept. Two players challenge each other using intelligent hints to narrow down possible numbers.
 
-      <a href="https://ternary-duel.vercel.app/">🎮 Live Demo</a>
-    </td>
+<p align="center">
+  <a href="https://ternary-duel.vercel.app/">🎮 Play Ternary Duel</a>
+  &nbsp; • &nbsp;
+  <a href="https://github.com/SHRIJA-S-S/ternary-duel">Source Code</a>
+</p>
 
-    <td width="50%" align="center" valign="top">
-      <h3>🔷 TriQR</h3>
+---
 
-      <a href="https://github.com/SHRIJA-S-S/tri-qr">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=SHRIJA-S-S&repo=tri-qr&theme=tokyonight&hide_border=true" width="100%" alt="TriQR"/>
-      </a>
+### 🔷 TriQR
 
-      <p>
-        An interactive 3D QR identity project combining personal links, customization and 3D experiences.
-      </p>
+<p align="center">
+  <a href="https://github.com/SHRIJA-S-S/tri-qr">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=SHRIJA-S-S&repo=tri-qr&theme=tokyonight&hide_border=true" width="48%" alt="TriQR"/>
+  </a>
+</p>
 
-      <a href="https://github.com/SHRIJA-S-S/tri-qr">View Project ↗</a>
-    </td>
-  </tr>
+An interactive 3D QR identity builder that transforms personal links into a customizable 3D experience.
 
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <h3>🎨 AR Loomis</h3>
+<p align="center">
+  <a href="https://github.com/SHRIJA-S-S/tri-qr">View Project ↗</a>
+</p>
 
-      <a href="https://github.com/SHRIJA-S-S/AR-Loomis">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=SHRIJA-S-S&repo=AR-Loomis&theme=tokyonight&hide_border=true" width="100%" alt="AR Loomis"/>
-      </a>
+---
 
-      <p>
-        An AR-assisted drawing application designed to help users learn facial construction using Loomis guidelines.
-      </p>
+### 🎨 AR Loomis
 
-      <a href="https://github.com/SHRIJA-S-S/AR-Loomis">View Project ↗</a>
-    </td>
+<p align="center">
+  <a href="https://github.com/SHRIJA-S-S/AR-Loomis">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=SHRIJA-S-S&repo=AR-Loomis&theme=tokyonight&hide_border=true" width="48%" alt="AR Loomis"/>
+  </a>
+</p>
 
-    <td width="50%" align="center" valign="top">
-      <h3>🌳 LeetCode Ecosystem</h3>
+An AR-assisted drawing application designed to help users understand facial construction through Loomis drawing guidelines.
 
-      <a href="https://github.com/SHRIJA-S-S/leetcode-ecosystem-test">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=SHRIJA-S-S&repo=leetcode-ecosystem-test&theme=tokyonight&hide_border=true" width="100%" alt="LeetCode Ecosystem"/>
-      </a>
+<p align="center">
+  <a href="https://github.com/SHRIJA-S-S/AR-Loomis">View Project ↗</a>
+</p>
 
-      <p>
-        A 3D botanical garden that visually represents coding progress through a growing ecosystem.
-      </p>
+---
 
-      <a href="https://shrija-s-s.github.io/leetcode-ecosystem-test/">Explore Garden ↗</a>
-    </td>
-  </tr>
-</table>
+### 🌳 LeetCode Ecosystem
+
+<p align="center">
+  <a href="https://github.com/SHRIJA-S-S/leetcode-ecosystem-test">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=SHRIJA-S-S&repo=leetcode-ecosystem-test&theme=tokyonight&hide_border=true" width="48%" alt="LeetCode Ecosystem"/>
+  </a>
+</p>
+
+A 3D botanical garden that grows and visually represents coding progress as more LeetCode problems are solved.
+
+<p align="center">
+  <a href="https://shrija-s-s.github.io/leetcode-ecosystem-test/">🌍 Explore the 3D Garden</a>
+  &nbsp; • &nbsp;
+  <a href="https://github.com/SHRIJA-S-S/leetcode-ecosystem-test">Source Code</a>
+</p>
+
+---
 
 <p align="center">
   <a href="https://github.com/SHRIJA-S-S?tab=repositories">
